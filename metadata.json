@@ -1,0 +1,11 @@
+{
+  "name": "ঘরের ডাক্তার",
+  "description": "গ্রামের মানুষের জন্য এআই ডাক্তার এবং ল্যাব রিপোর্ট বিশ্লেষক (ডাক্তার সিনথিয়া)",
+  "requestFramePermissions": [
+    "android.permission.CAMERA",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

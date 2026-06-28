@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer teal house silhouette -->
+    <path
+        android:fillColor="#0B7A75"
+        android:pathData="M54,23 L24,47 L29,52 L34,48 L34,84 C34,86.2 35.8,88 38,88 L70,88 C72.2,88 74,86.2 74,84 L74,48 L79,52 L84,47 Z" />
+        
+    <!-- White Doctor silhouette inside the house -->
+    <!-- Head circle: Center (54, 46), radius 7 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,39 C57.86,39 61,42.14 61,46 C61,49.86 57.86,53 54,53 C50.14,53 47,49.86 47,46 C47,42.14 50.14,39 54,39 Z" />
+        
+    <!-- Doctor shoulders/body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,56 C46.5,56 41,60.5 41,66 L41,80 L67,80 L67,66 C67,60.5 61.5,56 54,56 Z" />
+        
+    <!-- ECG Heartbeat wave passing through in white -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M18,58 L37,58 L42,42 L48,74 L52,50 L56,66 L60,58 L90,58" />
+        
+    <!-- Tiny details: Stethoscope around doctor neck -->
+    <path
+        android:strokeColor="#0B7A75"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M50,60 C50,65 58,65 58,60 M50,62 L48,65 C48,66 49,67 50,67 M58,62 L60,65" />
+</vector>
